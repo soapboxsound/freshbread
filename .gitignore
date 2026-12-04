@@ -18,3 +18,9 @@ npm-debug.log*
 # parked / unused reel cut
 /public/reel/exxon.mp4
 /public/reel/thumbs/exxon.jpg
+
+# local reel candidates (keep offline until curated into public/reel)
+/public/MIKE FILES/
+
+# typescript
+*.tsbuildinfo

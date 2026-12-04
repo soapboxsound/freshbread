@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
+import { brandExperience } from "@/data/brands";
 
 export const metadata: Metadata = {
   title: "About",
@@ -11,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="px-6 pt-28 pb-24 md:px-10">
-      <div className="mx-auto max-w-6xl">
+    <div className="pt-28 pb-24">
+      <div className="mx-auto max-w-6xl px-6 md:px-10">
         <Reveal>
           <p className="text-[11px] font-semibold tracking-[0.28em] text-accent uppercase">
             About
@@ -69,8 +70,47 @@ export default function AboutPage() {
             </Reveal>
           </div>
         </div>
+      </div>
 
-        <Reveal delay={80} className="mt-24">
+      <Reveal delay={80} className="mt-20 md:mt-24">
+        <div className="bg-panel px-6 py-14 md:px-10 md:py-16">
+          <div className="mx-auto max-w-[920px]">
+            <p className="text-center text-[10px] tracking-[0.2em] text-faint uppercase">
+              Brand experience
+            </p>
+            <ul className="mt-4 flex list-none flex-wrap items-center justify-center gap-x-[18px] gap-y-3.5 p-0">
+              {brandExperience.map((brand) =>
+                "text" in brand ? (
+                  <li
+                    key={brand.name}
+                    className="flex h-8 items-center justify-center px-0.5"
+                  >
+                    <span className="whitespace-nowrap text-[10px] tracking-[0.14em] text-paper/60 uppercase">
+                      {brand.name}
+                    </span>
+                  </li>
+                ) : (
+                  <li
+                    key={brand.name}
+                    className="flex h-8 items-center justify-center"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={brand.src}
+                      alt={brand.name}
+                      title={brand.name}
+                      className="block h-[26px] w-auto max-w-[128px] object-contain"
+                    />
+                  </li>
+                ),
+              )}
+            </ul>
+          </div>
+        </div>
+      </Reveal>
+
+      <div className="mx-auto mt-20 max-w-6xl px-6 md:mt-24 md:px-10">
+        <Reveal delay={80}>
           <p className="text-[11px] font-semibold tracking-[0.28em] text-accent uppercase">
             Capabilities
           </p>

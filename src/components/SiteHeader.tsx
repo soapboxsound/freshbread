@@ -54,11 +54,11 @@ export function SiteHeader() {
             aria-label="Fresh Bread home"
           >
             <Image
-              src="/assets/fresh-bread-wordmark-clean.png"
+              src="/assets/fresh-bread-wordmark-menu.png"
               alt="Fresh Bread NYC"
-              width={1024}
-              height={515}
-              className="h-8 w-auto md:h-9"
+              width={1009}
+              height={186}
+              className="h-7 w-auto md:h-8"
               priority
             />
           </Link>
