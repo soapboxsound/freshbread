@@ -190,7 +190,7 @@ export function WorkReel({ projects }: WorkReelProps) {
 
   return (
     <>
-      <ul className="mt-10 grid list-none grid-cols-1 p-0 sm:grid-cols-2">
+      <ul className="mt-10 grid list-none grid-cols-1 p-0 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {projects.map((project, i) => (
           <li key={project.slug} className="relative m-0 aspect-[16/10] min-w-0 p-0">
             <button
@@ -206,15 +206,15 @@ export function WorkReel({ projects }: WorkReelProps) {
                 src={project.poster}
                 alt=""
                 fill
-                sizes="(max-width: 640px) 100vw, 50vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
                 className="object-cover transition duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent transition duration-500 group-hover:from-ink/90 group-hover:via-ink/45" />
-              <div className="absolute inset-x-0 bottom-0 p-5 md:p-7">
-                <p className="text-[11px] font-semibold tracking-[0.28em] text-accent uppercase">
+              <div className="absolute inset-x-0 bottom-0 p-3.5 md:p-4">
+                <p className="text-[10px] font-semibold tracking-[0.22em] text-accent uppercase">
                   {project.client}
                 </p>
-                <h2 className="font-display mt-1.5 text-2xl font-bold tracking-tight text-paper md:text-3xl">
+                <h2 className="font-display mt-1 text-base font-bold tracking-tight text-paper md:text-lg">
                   {project.title}
                 </h2>
               </div>
