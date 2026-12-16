@@ -18,3 +18,32 @@ npm-debug.log*
 # parked / unused reel cut
 /public/reel/exxon.mp4
 /public/reel/thumbs/exxon.jpg
+
+# local reel candidates (keep offline until curated into public/reel)
+/public/MIKE FILES/
+
+# new reel cuts — local only until ready to ship
+/public/reel/rumble.mp4
+/public/reel/paramount-super-bowl.mp4
+/public/reel/skate-nation-ghana.mp4
+/public/reel/never-lost.mp4
+/public/reel/longboard-family.mp4
+/public/reel/team-amani.mp4
+/public/reel/precious-cargo.mp4
+/public/reel/one-fair-exchange.mp4
+/public/reel/legends-never-die.mp4
+/public/reel/truth-is-essential.mp4
+/public/reel/maurice-ashley.mp4
+/public/reel/major-taylor.mp4
+/public/reel/power-to-wonder.mp4
+/public/reel/prince-tributes.mp4
+/public/reel/last-da-vinci.mp4
+/public/reel/open-mind.mp4
+/public/reel/curry-3.mp4
+/public/reel/mama-said.mp4
+/public/reel/doppelgamer.mp4
+/public/reel/essentia.mp4
+/public/reel/secret-santa.mp4
+
+# typescript
+*.tsbuildinfo
